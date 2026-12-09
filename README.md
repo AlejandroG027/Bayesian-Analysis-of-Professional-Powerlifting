@@ -1,7 +1,7 @@
 # Statistical Bayesian Analysis of Global Professional Powerlifters
 
 ## Link to Report
-[Click here to view the full interactive report]([https://Users/jandro/Downloads/spring25/STAT415/STAT415R/STAT415P.html/](https://alejandrog027.github.io/Bayesian-Analysis-of-Professional-Powerlifting/))
+[Click here to view the full interactive report](https://alejandrog027.github.io/Bayesian-Analysis-of-Professional-Powerlifting/)
 
 ## Breif Overview
 This report analyzes the average maximum back squat, in Kilograms, for Male Power Lifters around the
